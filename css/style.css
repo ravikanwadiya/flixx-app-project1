@@ -1,0 +1,316 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+:root {
+  --color-primary: #020d18;
+  --color-secondary: #f1c40f;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  background: var(--color-primary);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Container */
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Header */
+
+header {
+  background: #000;
+  padding: 15px 0;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.active {
+  color: var(--color-secondary);
+  font-weight: 700;
+}
+.logo a {
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+/* Banner */
+
+.sectoin-container {
+  padding: 40px 20px;
+  background: url("../images/showcase-bg.jpg") center/cover no-repeat;
+  justify-content: center;
+  align-items: center;
+  .card {
+    background-color: var(--color-primary);
+    text-align: center;
+    i {
+      color: var(--color-secondary);
+    }
+  }
+  .card:hover {
+    transform: scale(1);
+    background-color: var(--color-primary);
+  }
+}
+
+.sectoin-container h2 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+/* Search */
+
+.search {
+  background: #052845;
+  padding: 25px 0;
+}
+
+.search-form {
+  text-align: center;
+}
+
+.search-radio {
+  margin-bottom: 10px;
+}
+
+.search-radio label {
+  margin-right: 15px;
+}
+
+.search-flex {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.search-flex input {
+  width: 400px;
+  padding: 10px;
+  border-radius: 4px;
+  border: none;
+  background-color: rgb(0, 0, 0);
+  color: aliceblue;
+}
+
+.btn-1 {
+  background: #f5c518;
+  border: none;
+  padding: 15px 40px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/* Movies Grid */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-top: 20px;
+}
+
+/* Card */
+
+.card {
+  background: #04376b;
+  padding: 5px;
+  overflow: hidden;
+}
+
+.card-img-top {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+.card:hover {
+  transform: scale(1.05);
+  transition: all 0.5s ease-in-out;
+  background: #0a4b8f;
+}
+
+.card-body {
+  padding: 10px;
+  font-size: 20px;
+}
+
+/* Footer */
+
+.main-footer {
+  background: #000;
+  margin-top: 40px;
+  padding: 20px 0;
+}
+
+.main-footer .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.social-links a {
+  color: white;
+  margin-left: 15px;
+  font-size: 18px;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--color-secondary);
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+  background: transparent;
+  transition: all 0.3s ease-in-out;
+}
+.btn:hover {
+  background: #f5c518;
+  color: #000;
+}
+.btn:disabled {
+  border-color: #ccc;
+  cursor: not-allowed;
+}
+
+.btn:disabled:hover {
+  background: transparent;
+  color: #fff;
+}
+#page-counter {
+  margin-top: 20px;
+}
+#prev {
+  margin-right: 10px;
+}
+
+/* Back Button */
+.back {
+  margin: 20px 0;
+}
+
+/* Movie Details Layout */
+.details-top {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+/* Text Styles */
+.text-primary {
+  color: var(--color-secondary);
+}
+
+.text-muted {
+  color: var(--text-color);
+}
+
+.text-secondary {
+  color: var(--color-secondary);
+  font-weight: 600;
+}
+
+/* Genre List */
+.list-group {
+  list-style: none;
+  margin: 10px 0 20px 0;
+}
+
+.list-group li {
+  padding: 5px 0;
+  color: var(--text-color);
+}
+
+/* Movie Info */
+.details-bottom {
+  margin-top: 40px;
+}
+
+.details-bottom h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.details-bottom ul {
+  list-style: none;
+  border-top: 1px solid #1b2a3a;
+}
+
+.details-bottom li {
+  padding: 15px 0;
+  border-bottom: 1px solid #1b2a3a;
+}
+
+/* Production Companies */
+.details-bottom h4 {
+  margin-top: 25px;
+}
+
+.details-bottom .list-group {
+  margin-top: 10px;
+  color: var(--text-color);
+}
+section {
+  display: block;
+  unicode-bidi: isolate;
+}
+.paper {
+  padding: 20px;
+  margin: 50px;
+}
+.paper-1 {
+  display: flex;
+  justify-content: center;
+}
+.details-top img {
+  width: 400px;
+  height: 100%;
+  padding: 30px;
+  margin-right: 60px;
+  object-fit: cover;
+}
+#search-title {
+  margin-top: 40px;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .details-top {
+    display: block;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: #ccc solid 1px;
+  }
+}
